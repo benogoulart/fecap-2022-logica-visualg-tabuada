@@ -1,0 +1,12 @@
+Var
+// Seção de Declarações das variáveis 
+      numero: inteiro
+
+Inicio
+// Seção de Comandos, procedimento, funções, operadores, etc... 
+      numero:= 101
+     enquanto numero > 1 faca
+     numero:= numero - 1
+     escreval (numero)
+     fimenquanto
+Fimalgoritmo

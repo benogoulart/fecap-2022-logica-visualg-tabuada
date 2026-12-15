@@ -26,15 +26,15 @@
 
 Exercicios de tabuada usando estrutura de repeticao (`enquanto`) em VisualG/Portugol (lista de exercicios 1-5).
 
-> **Origem:** Importado do Google Drive (acervo pessoal de materiais escolares). O Exercício 1 foi importado; os demais (2-5) estão listados e devem ser adicionados quando os arquivos estiverem disponiveis localmente (fora do estado "somente na nuvem" do OneDrive).
+> **Origem:** Importado do Google Drive (acervo pessoal de materiais escolares).
 
 ## Conteudo
 
-- `Exercicio-1.txt` - tabuada com laco `enquanto` (conteudo importado).
-- `Exercicio-2.txt` - (pendente de importacao: arquivo estava apenas na nuvem no OneDrive no momento da organizacao)
-- `Exercicio-3.txt` - (pendente de importacao)
-- `Exercicio-4.txt` - (pendente de importacao)
-- `Exercicio-5.txt` - (pendente de importacao)
+- `Exercicio-1.txt` - tabuada com laco `enquanto` (Exercício 1)
+- `Exercicio 2.txt` - exercício 2
+- `Exercicio 3.txt` - exercício 3
+- `Exercicio 4.txt` - exercício 4
+- `Exercicio 5.txt` - exercício 5
 
 ## Tecnologias
 
