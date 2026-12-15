@@ -1,0 +1,12 @@
+Var
+// SeÃ§Ã£o de DeclaraÃ§Ãµes das variÃ¡veis
+       numero: inteiro
+       contador: inteiro
+Inicio
+// SeÃ§Ã£o de Comandos, procedimento, funÃ§Ãµes, operadores, etc...
+     numero:= 5
+     enquanto contador < 10 faca
+     contador<-contador + 1
+     escreval (numero , " x ", contador, " = ", numero * contador)
+     fimenquanto
+Fimalgoritmo
